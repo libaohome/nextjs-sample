@@ -1,0 +1,13 @@
+import mysql from 'mysql2/promise';
+
+const pool = mysql.createPool({
+    host: 'your host', // 本地开发一般直接用localhost
+    user: 'your username', // 一般是root
+    password: 'your password',
+    database: 'nextDemo',
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0
+});
+
+export default pool;

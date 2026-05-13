@@ -1,0 +1,19 @@
+// import { useRouter } from 'next/router';
+// import React, { useEffect } from 'react';
+
+// export default(context) => {
+//     const { Component, pageProps } = context;
+//     const router = useRouter();
+//     useEffect(() => {
+//         if(!WHITE_LIST.includes(router.pathname)) router.push('login');
+//     }, []);
+//     return <Component {...pageProps}/>
+// };
+
+// // 白名单，只能访问到以下页面
+// const WHITE_LIST = [
+//     '/article',
+//     '/b/c',
+//     '/login',
+//     '/protect',
+// ]
